@@ -1,0 +1,10 @@
+# Ignore compiled binaries
+*.exe
+*.out
+*.o
+
+# Ignore build directories
+build/
+
+# Ignore VS Code settings
+.vscode/
